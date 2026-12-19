@@ -1,4 +1,4 @@
-FROM maven:3.10.0
+FROM maven:3.10.3
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
 		ca-certificates \
